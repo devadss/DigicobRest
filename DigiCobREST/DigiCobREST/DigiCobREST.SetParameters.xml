@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <setParameter name="IIS Web Application Name" value="Default Web Site/DigiCobREST_deploy" />
+  <setParameter name="DefaultConnection-Web.config Connection String" value="Data Source=SREEVALSANCG;Initial Catalog=DigiCob;Persist Security Info=True;User ID=sa;Password=1234" />
+  <setParameter name="DigiCobRESTDataModel-Web.config Connection String" value="Data Source=SREEVALSANCG;Initial Catalog=DigiCob;User ID=sa;Password=1234" />
+  <setParameter name="DigiCobREST.Models.ApplicationDbContext-Web.config Connection String" value="Data Source=SREEVALSANCG;Initial Catalog=DigiCob;Persist Security Info=True;User ID=sa;Password=1234" />
+</parameters>
